@@ -1,0 +1,25 @@
+# Build folder
+/build/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+*.cmake
+
+# Executables
+PathfindingVisualizer
+*.out
+*.exe
+
+# VS Code settings (optional, local IDE settings)
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Other OS/Editor files
+*.swp
+*.swo
+*.log
